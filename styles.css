@@ -151,4 +151,10 @@ button:active {
         margin: 0 auto;
         display: block;
     }
+
+    @media screen and (max-width: 330px){
+        .container-left {
+            height: 70%;
+        }
+    }
 }
